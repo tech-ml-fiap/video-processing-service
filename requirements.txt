@@ -1,0 +1,12 @@
+fastapi~=0.116.2
+uvicorn
+pydantic
+python-dotenv~=1.1.1
+sqlalchemy~=2.0.43
+psycopg2-binary
+aiofiles
+pytest
+python-jose~=3.5.0
+alembic~=1.16.5
+python-multipart
+httpx
